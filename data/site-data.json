@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "source": "OpenAlex",
   "metrics": {
-    "citations": 119,
+    "citations": 124,
     "h_index": 6,
     "i10_index": 6
   },
@@ -17,15 +17,15 @@
     },
     {
       "year": 2024,
-      "citations": 15
+      "citations": 17
     },
     {
       "year": 2025,
-      "citations": 30
+      "citations": 31
     },
     {
       "year": 2026,
-      "citations": 55
+      "citations": 57
     }
   ],
   "publications": [
@@ -114,7 +114,7 @@
       "year": 2025,
       "title": "Experimental Insights Into the Hydraulic Behaviour of Sinuous Channel due to Vegetated Floodplain Corridor",
       "venue": "Ecohydrology",
-      "details": "18(5)",
+      "details": "18(5), e70084",
       "doi": "10.1002/eco.70084",
       "citations": 4,
       "authors": [
@@ -146,9 +146,9 @@
       "year": 2025,
       "title": "Harnessing Vegetation as a Nature‐Based Solution for Integrated River Corridor Management: A Path Towards Harmonized Human–Nature Synergy",
       "venue": "Ecohydrology",
-      "details": "18(5)",
+      "details": "18(5), e70094",
       "doi": "10.1002/eco.70094",
-      "citations": 15,
+      "citations": 16,
       "authors": [
         {
           "name": "Maurya, O. P.",
@@ -166,36 +166,8 @@
       "quartile": "Q1"
     },
     {
-      "type": "journal",
-      "year": 2024,
-      "title": "Exploring the influence of vegetated mid-channel bar on flow and turbulence in bifurcated channels: An experimental approach",
-      "venue": "Advances in Water Resources",
-      "details": "189, 104727",
-      "doi": "10.1016/j.advwatres.2024.104727",
-      "citations": 21,
-      "authors": [
-        {
-          "name": "Nandi, K. K.",
-          "me": true
-        },
-        {
-          "name": "Kakati, R.",
-          "me": false
-        },
-        {
-          "name": "Dutta, S.",
-          "me": false
-        },
-        {
-          "name": "Khatua, K. K.",
-          "me": false
-        }
-      ],
-      "quartile": "Q1"
-    },
-    {
       "type": "conference",
-      "year": 2024,
+      "year": 2025,
       "title": "Exploring the Mechanisms and Vegetative Influence on River Bank Migration in Sinuous Channels",
       "venue": "EGU General Assembly Conference Abstracts",
       "details": "",
@@ -234,12 +206,40 @@
     },
     {
       "type": "journal",
+      "year": 2024,
+      "title": "Exploring the influence of vegetated mid-channel bar on flow and turbulence in bifurcated channels: An experimental approach",
+      "venue": "Advances in Water Resources",
+      "details": "189, 104727",
+      "doi": "10.1016/j.advwatres.2024.104727",
+      "citations": 21,
+      "authors": [
+        {
+          "name": "Nandi, K. K.",
+          "me": true
+        },
+        {
+          "name": "Kakati, R.",
+          "me": false
+        },
+        {
+          "name": "Dutta, S.",
+          "me": false
+        },
+        {
+          "name": "Khatua, K. K.",
+          "me": false
+        }
+      ],
+      "quartile": "Q1"
+    },
+    {
+      "type": "journal",
       "year": 2023,
       "title": "Developing process-based geomorphic indicators for understanding river dynamics of a highly braided system: Implications for designing resilience based management strategies",
       "venue": "CATENA",
       "details": "232, 107411",
       "doi": "10.1016/j.catena.2023.107411",
-      "citations": 10,
+      "citations": 11,
       "authors": [
         {
           "name": "Pradhan, C.",
@@ -295,7 +295,7 @@
       "venue": "EGU General Assembly Conference Abstracts",
       "details": "",
       "doi": "10.5194/egusphere-egu23-15950",
-      "citations": 0,
+      "citations": 1,
       "authors": [
         {
           "name": "U, A. K.",
@@ -320,7 +320,7 @@
       "year": 2022,
       "title": "How dynamic is the Brahmaputra? Understanding the process–form–vegetation interactions for hierarchies of energy dissipation",
       "venue": "Ecohydrology",
-      "details": "15(3)",
+      "details": "15(3), e2416",
       "doi": "10.1002/eco.2416",
       "citations": 22,
       "authors": [
