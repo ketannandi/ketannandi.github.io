@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "source": "OpenAlex",
   "metrics": {
     "citations": 131,
@@ -62,7 +62,7 @@
       "year": 2026,
       "title": "Process-Based Response of Flow-Vegetation Interactions in Bifurcated Channel Systems: A Laboratory Investigation",
       "venue": "Journal of Hydraulic Engineering",
-      "details": "153(1)",
+      "details": "153(1), 04026059",
       "doi": "10.1061/jhend8.hyeng-14905",
       "citations": 0,
       "authors": [
