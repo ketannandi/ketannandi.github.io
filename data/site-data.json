@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "source": "OpenAlex",
   "metrics": {
-    "citations": 131,
+    "citations": 133,
     "h_index": 6,
     "i10_index": 6
   },
@@ -25,7 +25,7 @@
     },
     {
       "year": 2026,
-      "citations": 63
+      "citations": 65
     }
   ],
   "publications": [
@@ -211,7 +211,7 @@
       "venue": "Advances in Water Resources",
       "details": "189, 104727",
       "doi": "10.1016/j.advwatres.2024.104727",
-      "citations": 22,
+      "citations": 23,
       "authors": [
         {
           "name": "Nandi, K. K.",
@@ -350,7 +350,7 @@
       "venue": "Journal of Hydrology",
       "details": "615, 128662",
       "doi": "10.1016/j.jhydrol.2022.128662",
-      "citations": 23,
+      "citations": 24,
       "authors": [
         {
           "name": "Nandi, K. K.",
@@ -379,7 +379,7 @@
       "type": "chapter",
       "year": 2022,
       "title": "Development of a Semi-distributed Rainfall-Runoff Model for Water Budgeting in Macropore Dominated Hilly River Basins",
-      "venue": "Water science and technology library",
+      "venue": "Water Science and Technology Library",
       "details": "17–34",
       "doi": "10.1007/978-3-031-12059-6_2",
       "citations": 1,
